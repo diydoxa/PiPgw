@@ -9,3 +9,5 @@ class ExpenseTracker:
     def view_expenses(self):
         for expense in self.expenses:
             print(f"Amount: {expense['amount']}, Category: {expense['category']}")
+
+print("test")
