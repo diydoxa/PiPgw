@@ -1,7 +1,7 @@
-## For MENU ONLY
+  ## For MENU ONLY
 def main():
     while True:
-        print("\n--- Shopping Cart Menu ---")
+        print("\n--- Expense tracker Menu ---")
         print("1. View Your balance")
         print("2. Add money to account")
         print("3. View expence history ")
