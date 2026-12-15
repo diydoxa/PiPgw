@@ -12,19 +12,19 @@ def main():
         choice = input("Enter your choice: ")
         
         if choice == "1":
-                print("YOUR Balance")
+                print("Your Balance is {display_current_balance}")
 
         elif choice == "2":
         
-                print("How much money you want to add")
+                print("How much money you want to add: ")
 
         elif choice == "3":
           
-                print("Here is uour expense history.")
+                print("Here is your expense history, choose which period: ")
 
         elif choice == "4":
            
-            print("Expenses recorded")
+            print("Expenses recorded.")
 
         elif choice == "5":
             print("Saved")
