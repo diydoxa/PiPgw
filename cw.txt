@@ -1,3 +1,4 @@
 ********Main menu*******
 1. View balance
-2. View history
+2. Add njkh
+3.
