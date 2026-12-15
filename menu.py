@@ -1,26 +1,39 @@
-print(“\n— Personal Expense tracker menu —“)
-print(“1. View you balance”)
-print(“2. Add Item to Cart”)
-Add money to account)
-print(“4. Record expenses”)
-print(“5. Save “)
-print(“6. Exit”)
-choice = input “Enter your choice: “)
-if choice =“1”:
-print(“This is your balance”)
-elif choice = “2”:
-print(“This is your history”)
-elif choice ==
-“3”:
-print(“Add money to the account”)
-elif choice == “4”:
-print(“Record expenses”)
-elif choice == “5”:
-print(“Do you want save”)
-elif choice == “6”:
-print(“Exiting Goodbye”)
+## For MENU ONLY
+def main():
+    while True:
+        print("\n--- Shopping Cart Menu ---")
+        print("1. View Your balance")
+        print("2. Add money to account")
+        print("3. View expence history ")
+        print("4. Record Expenses")
+        print("5. Save ")
+        print("6. Exit")
 
+        choice = input("Enter your choice: ")
+        
+        if choice == "1":
+                print("YOUR Balance")
 
-if name.
-- “ main”:
-main()
+        elif choice == "2":
+        
+                print("How much money you want to add")
+
+        elif choice == "3":
+          
+                print("Here is uour expense history.")
+
+        elif choice == "4":
+           
+            print("Expenses recorded")
+
+        elif choice == "5":
+            print("Saved")
+
+        elif choice == "6":
+            print("Exiting. Goodbye!")
+            break
+        else:
+            print("Invali`d choice.")
+           
+if __name__ == "__main__":
+    main()
