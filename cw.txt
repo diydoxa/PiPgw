@@ -1,10 +1,11 @@
 ********Main menu*******
-1. View you balance
-2. Add item to Cart
-3. Add money to account
-4. Record expenses
+1. View Your balance
+2. Add money to account
+3. View expence history 
+4. Record Expenses
 5. Save 
-6. Exit 
+6. Exit
+Enter your choice 
  _____ View Balance____
 1.Income 100.000 Overcome 10.000
 2. 
