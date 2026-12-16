@@ -8,7 +8,7 @@
 Enter your choice 
  _____ View Balance____
 1.Current Balance:100.0$
-2. Enret amount to add:50$
+2. Enter amount to add:50$
     New Balance:150.0$
 3. Expenses History
    No expenses recorded yet
