@@ -1,4 +1,20 @@
 ---Add money menu----
-1. asdf
-2.sdfdsf
-3. asdfsdf
+1. Select Income Source:
+  - Salary
+  - Receive Business Income
+  - Back to Main Menu
+2.Enter income amount
+  - Enter the amount received from salary or business.
+3. Select Card
+  - Daily Usage Card
+  - Savings Card
+  - Back
+4. Enter Amount to add
+  - Enter how much money you want to transfer to the selected card
+5. Confirm transaction
+  - Confirm
+  - Cancel
+6.Display Updated Card Balance
+  - Show the amount added
+  - Show the previous card 
+  - Show the new card balance
