@@ -10,4 +10,11 @@ class ExpenseTracker:
         for expense in self.expenses:
             print(f"Amount: {expense['amount']}, Category: {expense['category']}")
 
-print("test")
+print("Expense Tracker Initialized.")
+tracker = ExpenseTracker()
+add_expense = input("Would you like to add an expense? (yes/no): ").strip().lower()
+if add_expense == "yes":
+    amount = float(input("Enter the expense amount: "))
+    category = input("Enter the expense category: ")
+    tracker.add_expense(amount, category)
+    print("Expense added successfully!")
