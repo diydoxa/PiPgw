@@ -1,0 +1,11 @@
+--- VIEW HISTORY ---
+View All Transactions
+View Income History
+View Expense History
+Search Transactions by Date
+Return to Main Menu
+      --- Search Transactions by Date ---
+     Choose by month (within the last 3 months).
+      Display transactions for the selected month.
+      Show transaction type, amount, card and description.
+      Return to View History Menu.
